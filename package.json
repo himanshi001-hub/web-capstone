@@ -1,0 +1,15 @@
+{
+  "name": "habithub",
+  "version": "1.0.0",
+  "private": true,
+  "description": "HabitHub – habit tracker with streaks (React + Express + MongoDB)",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "dev:api": "npm --prefix backend run dev",
+    "dev:web": "npm --prefix frontend run dev",
+    "seed": "npm --prefix backend run seed",
+    "test": "npm --prefix backend test",
+    "build": "npm --prefix frontend run build",
+    "start": "npm --prefix backend start"
+  }
+}

@@ -1,0 +1,15 @@
+# Local MongoDB with the HabitHub indexes created automatically.
+#   docker compose up -d
+services:
+  mongo:
+    image: mongo:7
+    container_name: habithub-mongo
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - habithub-data:/data/db
+      - ./database/mongo-init.js:/docker-entrypoint-initdb.d/mongo-init.js:ro
+
+volumes:
+  habithub-data:
